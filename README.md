@@ -4,7 +4,7 @@ Web developer based in Germany. I design and build websites and online shops for
 
 ### 🛠 Skills
 
-HTML · CSS / SCSS · JavaScript · PHP · WordPress · WooCommerce · Responsive Design
+HTML · CSS / SCSS · JavaScript · PHP · Bootstrap · WordPress · WooCommerce · Responsive Design
 
 ### 🌐 Live projects
 
@@ -14,9 +14,13 @@ HTML · CSS / SCSS · JavaScript · PHP · WordPress · WooCommerce · Responsiv
 
 ### 📂 Projects on GitHub
 
-**[Kazem](https://github.com/Faramarz-zamani/Kazem)**: multi-page website for a carpentry business
-
-**[postam](https://github.com/Faramarz-zamani/postam)**: landing page for a furniture workshop
+| Project | Description | Live demo |
+|---|---|---|
+| [Kazem](https://github.com/Faramarz-zamani/Kazem) | Multi-page website for a carpentry business (HTML, SCSS, JS) | [View](https://faramarz-zamani.github.io/Kazem/) |
+| [potsdam-fishing-club](https://github.com/Faramarz-zamani/potsdam-fishing-club) | Responsive website for a fishing club (Bootstrap) | [View](https://faramarz-zamani.github.io/potsdam-fishing-club/) |
+| [postam](https://github.com/Faramarz-zamani/postam) | Landing page for a furniture workshop (HTML, CSS) | [View](https://faramarz-zamani.github.io/postam/) |
+| [carpentry-bootstrap](https://github.com/Faramarz-zamani/carpentry-bootstrap) | Carpentry website built with Bootstrap 5 | [View](https://faramarz-zamani.github.io/carpentry-bootstrap/) |
+| [javascript-practice](https://github.com/Faramarz-zamani/javascript-practice) | JavaScript exercises: calculator, Pong, guessing game and more | Code |
 
 ### 🗣 Languages
 
